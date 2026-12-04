@@ -1,16 +1,23 @@
 {
-  "updatedAt": "2026-12-02T22:49:13.658284+00:00",
+  "updatedAt": "2026-12-04T02:03:48.687168+00:00",
   "note": "Recent RSS headlines filtered by a small academic vocabulary list; not an IELTS frequency ranking.",
   "candidates": [
     {
-      "word": "data",
+      "word": "major",
       "count": 2,
       "sources": [
         "BBC Science"
       ]
     },
     {
-      "word": "sector",
+      "word": "data",
+      "count": 1,
+      "sources": [
+        "BBC Science"
+      ]
+    },
+    {
+      "word": "issue",
       "count": 1,
       "sources": [
         "BBC Business"

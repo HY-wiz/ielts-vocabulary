@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:32:20.116646+00:00",
+  "updatedAt": "2026-12-17T07:23:13.701038+00:00",
   "note": "Recent RSS headlines filtered by a small academic vocabulary list; not an IELTS frequency ranking.",
   "candidates": [
     {
@@ -19,13 +19,6 @@
     {
       "word": "finance",
       "count": 2,
-      "sources": [
-        "BBC Business"
-      ]
-    },
-    {
-      "word": "major",
-      "count": 1,
       "sources": [
         "BBC Business"
       ]

@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-17T07:23:13.701038+00:00",
+  "updatedAt": "2026-12-18T06:44:45.070831+00:00",
   "note": "Recent RSS headlines filtered by a small academic vocabulary list; not an IELTS frequency ranking.",
   "candidates": [
-    {
-      "word": "environment",
-      "count": 3,
-      "sources": [
-        "BBC Science"
-      ]
-    },
     {
       "word": "data",
       "count": 2,
@@ -17,10 +10,17 @@
       ]
     },
     {
-      "word": "finance",
-      "count": 2,
+      "word": "legal",
+      "count": 1,
       "sources": [
-        "BBC Business"
+        "BBC Science"
+      ]
+    },
+    {
+      "word": "environment",
+      "count": 1,
+      "sources": [
+        "BBC Science"
       ]
     }
   ]

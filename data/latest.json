@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T08:00:27.110684+00:00",
+  "updatedAt": "2027-01-02T07:50:29.946706+00:00",
   "note": "Recent RSS headlines filtered by a small academic vocabulary list; not an IELTS frequency ranking.",
   "candidates": [
     {
-      "word": "economic",
-      "count": 1,
+      "word": "environment",
+      "count": 2,
       "sources": [
-        "BBC Business"
+        "BBC Science"
       ]
     }
   ]
